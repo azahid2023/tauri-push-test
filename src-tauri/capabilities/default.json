@@ -1,0 +1,22 @@
+{
+  "$schema": "../gen/schemas/mobile-schema.json",
+  "identifier": "default",
+  "description": "Capability for the main window",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "opener:default",
+    "notifications:default",
+    "notifications:allow-is-permission-granted",
+    "notifications:allow-request-permission",
+    "notifications:allow-show",
+    "notifications:allow-register-listener",
+    "notifications:allow-create-channel",
+    "notifications:allow-register-action-types",
+    "notifications:allow-notify",
+    "notifications:allow-batch",
+    "notifications:allow-cancel",
+    "notifications:allow-get-pending",
+    "notifications:allow-get-active"
+  ]
+}

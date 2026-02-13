@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">tauri-push-test</string>
+    <string name="main_activity_title">tauri-push-test</string>
+</resources>
